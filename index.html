@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Future Foundation - Protecting Biodiversity & Indigenous Communities</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #1a472a;
+            --secondary: #d4af37;
+            --light: #f8f9fa;
+            --dark: #2c3e50;
+            --accent: #e74c3c;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--secondary);
+            color: #000;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #c19b2c;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #153a22;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            color: var(--primary);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary);
+            color: white;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            font-size: 2.2rem;
+            margin-right: 10px;
+            color: var(--secondary);
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .nav-menu {
+            display: flex;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            font-weight: 500;
+            transition: color 0.3s ease;
+            padding: 5px 0;
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--secondary);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .donate-btn {
+            background-color: var(--accent);
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .donate-btn:hover {
+            background-color: #c0392b;
+            color: white;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://media.istockphoto.com/id/535555239/photo/happy-indian-school-children.jpg?s=612x612&w=0&k=20&c=fcpTUHiHJuaeRS-xHJy4oOflwKpBooiPecyewzohvhk=') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 180px 0 100px;
+            margin-top: 70px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Mission Section */
+        .mission {
+            background-color: var(--light);
+            text-align: center;
+        }
+
+        .mission p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* Pillars Section */
+        .pillars {
+            background-color: white;
+        }
+
+        .pillars-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .pillar {
+            flex: 1;
+            min-width: 300px;
+            margin: 15px;
+            padding: 30px;
+            text-align: center;
+            background-color: var(--light);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .pillar:hover {
+            transform: translateY(-10px);
+        }
+
+        .pillar i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .pillar h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* Impact Section */
+        .impact {
+            background-color: var(--light);
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .impact-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .impact-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .impact-content {
+            padding: 25px;
+        }
+
+        .impact-content h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .impact-content p {
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        /* Challenge Section */
+        .challenge {
+            background-color: white;
+        }
+
+        .challenge-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .challenge-content p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        /* Landscape Section */
+        .landscape {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&auto=format&fit=crop&w=1948&q=80') no-repeat center center/cover;
+            background-attachment: fixed;
+        }
+
+        .landscape-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .landscape-content p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        /* News Section */
+        .news {
+            background-color: var(--light);
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .news-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .news-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .news-content {
+            padding: 25px;
+        }
+
+        .news-content h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .news-content p {
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .read-more {
+            color: var(--primary);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .read-more i {
+            margin-left: 5px;
+            transition: transform 0.3s ease;
+        }
+
+        .read-more:hover i {
+            transform: translateX(5px);
+        }
+
+        /* Donation Section */
+        .donation {
+            background-color: white;
+            text-align: center;
+        }
+
+        .donation-options {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .donation-type {
+            padding: 10px 20px;
+            background-color: var(--light);
+            margin: 0 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .donation-type.active {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .amount-options {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .amount-option {
+            padding: 15px 25px;
+            margin: 10px;
+            background-color: var(--light);
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .amount-option.active {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .currency-select {
+            margin-bottom: 30px;
+        }
+
+        .currency-select select {
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--secondary);
+        }
+
+        .social-links {
+            display: flex;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary);
+            color: #000;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 600px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 30px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #777;
+        }
+
+        .close-modal:hover {
+            color: #333;
+        }
+
+        .modal h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        /* Contact Form Styles */
+        .contact-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Donation Form Styles */
+        .donation-form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .payment-method {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+
+        .payment-option {
+            flex: 1;
+            text-align: center;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .payment-option.active {
+            border-color: var(--primary);
+            background-color: rgba(26, 71, 42, 0.05);
+        }
+
+        .payment-option i {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #777;
+        }
+
+        .payment-option.active i {
+            color: var(--primary);
+        }
+
+        .payment-details {
+            margin-top: 20px;
+            display: none;
+        }
+
+        .payment-details.active {
+            display: block;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 30px;
+            background-color: #f0f9f0;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .success-message i {
+            font-size: 3rem;
+            color: #2ecc71;
+            margin-bottom: 15px;
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            .header-top {
+                padding: 10px 0;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background-color: var(--primary);
+                flex-direction: column;
+                align-items: center;
+                padding-top: 50px;
+                transition: left 0.3s ease;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero {
+                padding: 150px 0 80px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .pillar {
+                min-width: 100%;
+                margin: 10px 0;
+            }
+
+            .donation-options {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .donation-type {
+                margin: 5px 0;
+                width: 200px;
+                text-align: center;
+            }
+
+            .amount-options {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .amount-option {
+                width: 200px;
+                text-align: center;
+            }
+
+            .contact-form {
+                grid-template-columns: 1fr;
+            }
+
+            .payment-method {
+                flex-direction: column;
+            }
+
+            .payment-option {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo-container">
+                    <a href="#" class="logo">
+                        <i class="fas fa-tree logo-icon"></i>
+                        Bright Future Foundation
+                    </a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link" data-target="ecolodges">ECOLODGES</a></li>
+                    <li><a href="#" class="nav-link" data-target="itineraries">ITINERARIES</a></li>
+                    <li><a href="#" class="nav-link" data-target="foundation">THE FOUNDATION</a></li>
+                    <li><a href="#" class="nav-link" data-target="about">ABOUT</a></li>
+                    <li><a href="#" class="nav-link" data-target="contact">CONTACT</a></li>
+                    <li><a href="#" class="donate-btn" id="donate-nav">DONATE</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1> Bright Future Foundation</h1>
+            <p>Investing in Indigenous People. Protecting biodiversity. Fighting climate change.</p>
+            <a href="#" class="btn" id="hero-donate">MAKE A DONATION</a>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="container">
+            <h2 class="section-title">OUR MISSION</h2>
+            <p> Bright Future Foundation is working to protect the 850,000-acre Namunyak Community Conservancy, the wildlife and Indigenous Samburu who call this land their home.</p>
+        </div>
+    </section>
+
+    <!-- Pillars Section -->
+    <section class="pillars">
+        <div class="container">
+            <h2 class="section-title">Our Three Key Pillars</h2>
+            <div class="pillars-container">
+                <div class="pillar">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Education & Health</h3>
+                    <p>Providing healthcare and education to indigenous communities while preserving their cultural heritage.</p>
+                </div>
+                <div class="pillar">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Enterprise Development</h3>
+                    <p>Creating sustainable economic opportunities that empower local communities and protect biodiversity.</p>
+                </div>
+                <div class="pillar">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Conservation</h3>
+                    <p>Protecting wildlife and natural habitats through community-led conservation initiatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact">
+        <div class="container">
+            <h2 class="section-title">Our Impact & Programs</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-img" style="background-image: url('https://media.istockphoto.com/id/519084632/photo/she-works-for-a-cause-not-an-applause.jpg?s=612x612&w=0&k=20&c=xEgNK3dTa2o74iidd9cxsHqJI4K-EAx5bUOGVfe5vYo=');"></div>
+                    <div class="impact-content">
+                        <h3>Healthcare</h3>
+                        <p> Bright Future Foundation has pioneered a mobile health clinic specialising in Paediatric and Maternal care.</p>
+                        <a href="#" class="read-more">Visit page <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-img" style="background-image: url('https://thumbs.dreamstime.com/b/puducherry-india-december-circa-unidentified-happy-pupils-classmates-government-school-uniforms-studying-reading-english-books-138817245.jpg');"></div>
+                    <div class="impact-content">
+                        <h3>Education</h3>
+                        <p> Bright Future Fundation developed a first of its kind Nomadic Montessori Education system to access difficult to reach communities.</p>
+                        <a href="#" class="read-more">Visit page <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-img" style="background-image: url('https://ed.stanford.edu/sites/default/files/news_images/school_food_creditusdeptofag_flickr_creative_commons.jpg');"></div>
+                    <div class="impact-content">
+                        <h3>Food</h3>
+                        <p> Bright Future Fundation develops enterprise models that empower individuals, primarily women, to generate their own income.</p>
+                        <a href="#" class="read-more">Visit page <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- <div class="impact-card">
+                    <div class="impact-img" style="background-image: url('https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');"></div>
+                    <div class="impact-content">
+                        <h3>Animals</h3>
+                        <p> Bright Future Fundation actively supports the management of 30+ orphan elephants cared for at the Reteti.</p>
+                        <a href="#" class="read-more">Visit site <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenge Section -->
+    <section class="challenge">
+        <div class="container">
+            <h2 class="section-title">THE CHALLENGE</h2>
+            <div class="challenge-content">
+                <p>70% of Africa's wildlife exists outside of National Parks and Reserves.</p>
+                <p>Most of Africa's remaining biodiversity is co-habited by wildlife and Indigenous Peoples. Preserving this biodiversity is key to turning around the climate crisis, as these areas are major carbon sinks.</p>
+                <p>The cycle of poverty in Indigenous communities is deepening due to rapid urbanisation, loss of indigenous identity, biodiversity loss, irreversible loss of species, critical watershed damage, and climate change.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Landscape Section -->
+    <section class="landscape">
+        <div class="container">
+            <h2 class="section-title">THE LANDSCAPE</h2>
+            <div class="landscape-content">
+                <p>In the northern frontier of Kenya, in the heart of Samburu, lies Namunyak Wildlife Conservancy.</p>
+                <p>An area of 850,000 acres of wilderness in the Mathews Range - a critically important watershed for Northern Kenya.</p>
+                <p>Namunyak Conservancy is home to nomadic Samburu pastoralists, Kenya's 2nd largest elephant population, Kenya's largest population of Reticulated giraffe, as well as endangered Grévy's Zebra, Ilyona, kudu, lion, and leopard.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news">
+        <div class="container">
+            <h2 class="section-title">News from  Bright Future Foundation</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-img" style="background-image: url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');"></div>
+                    <div class="news-content">
+                        <h3>MORE THAN 5,000 BUNDS DUG AND RESEEDED TO MAKE MOST OF SHORT RAINS!</h3>
+                        <p>When the rains arrive, it's crucial to capture every last drop — making sure that nothing gets washed away over the day, leaves soil. Thanks to the commitment of 310 members of the Samburu community, more than 5,000 bands were dug and reusable! In less than 2 months...</p>
+                        <a href="#" class="read-more">READ MORE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-img" style="background-image: url('https://media.istockphoto.com/id/2168104632/photo/two-diverse-activists-working-together-to-plant-more-trees-and-greenery.jpg?s=612x612&w=0&k=20&c=Xy_96RWOUUX5tRrxJMWBdA8s1O9cBAM8A44GhAnqFO4=');"></div>
+                    <div class="news-content">
+                        <h3>18 MONTHS LATER: HOW THE TREES AT OUR NOMADIC MONTESSORI SCHOOLS HAVE GROWN!</h3>
+                        <p>Last May, our Eco Rangers planted 100 trees across three locations in Namunyak Community Conservancy and we're thrilled to report that despite the tough conditions in Northern Kenya, they are thriving. Have a look!</p>
+                        <a href="#" class="read-more">READ MORE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-img" style="background-image: url('https://ngobox.org/news/NL.png');"></div>
+                    <div class="news-content">
+                        <h3>TEACHER STELLA SHINES AT INTERNATIONAL MONTESSORI EVENT</h3>
+                        <p>When Teacher Stella Lennapista was recently invited to deliver a speech at the Annual Global Meeting of the Association Montessori Internationale (AMI) in the Netherlands, her presentation on our Nomadic Education Program held the audience spellbound!</p>
+                        <a href="#" class="read-more">READ MORE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section class="donation">
+        <div class="container">
+            <h2 class="section-title">SUPPORT  Bright Future Foundation</h2>
+            <div class="donation-options">
+                <div class="donation-type active">One time</div>
+                <div class="donation-type">Monthly</div>
+            </div>
+            <h3>Choose an amount</h3>
+            <div class="amount-options">
+                <div class="amount-option">$50</div>
+                <div class="amount-option active">$100</div>
+                <div class="amount-option">$500</div>
+                <div class="amount-option">$1,000</div>
+            </div>
+            <div class="currency-select">
+                <select>
+                    <option>USD</option>
+                    <option>EUR</option>
+                    <option>GBP</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <a href="#" class="btn btn-primary" id="donate-section">DONATE NOW</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Follow us for regular updates</h3>
+                    <p><strong> Bright Future Foundation ECOLODGES</strong><br>Instagram | Facebook</p>
+                    <p><strong> Bright Future Foundation</strong><br>Instagram | Facebook</p>
+                    <p><strong>RETEIT ELEPHANT SANCTUARY</strong><br>Instagram | Facebook</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Conservation, Community and Ecotourism</h3>
+                    <p> Bright Future Foundation is a flagship community-driven ecotourism and conservation initiative in Northern Kenya.</p>
+                    <a href="#" class="btn">BOOK YOUR STAY</a>
+                </div>
+                <div class="footer-column">
+                    <h3>DESTINATIONS</h3>
+                    <ul>
+                        <li><a href="#"> Bright Future Foundation Camp</a></li>
+                        <li><a href="#"> Bright Future Foundation Treehouses</a></li>
+                        <li><a href="#">Reteti House</a></li>
+                        <li><a href="#"> Bright Future Foundation Wilderness</a></li>
+                        <li><a href="#">Activities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>HOW TO DONATE</h3>
+                    <ul>
+                        <li><a href="#">Make a Donation</a></li>
+                        <li><a href="#">Adopt a Reteti Elephant</a></li>
+                        <li><a href="#">Send a Cheque or Direct Wire</a></li>
+                        <li><a href="#">Corporate Matching Program</a></li>
+                        <li><a href="#">Give a Legacy Gift</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>GET IN TOUCH</h3>
+                    <ul>
+                        <li><a href="#">Contact  Bright Future Fundation</a></li>
+                        <li><a href="#">Contact  Bright Future Fundation Ecolodges</a></li>
+                        <li><a href="#">Join Our Newsletter</a></li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025  Bright Future Foundation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Foundation Modal -->
+    <div class="modal" id="foundation-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2> Bright Future Foundation</h2>
+            <p> Bright Future Foundation sincerely engages the indigenous Samburu community to preserve their cultural independence and build economic strength through smart planning and local leadership partnerships.</p>
+            <p>Our work focuses on three key pillars:</p>
+            <ul>
+                <li><strong>Education & Health:</strong> Providing healthcare and education to indigenous communities while preserving their cultural heritage.</li>
+                <li><strong>Enterprise Development:</strong> Creating sustainable economic opportunities that empower local communities and protect biodiversity.</li>
+                <li><strong>Conservation:</strong> Protecting wildlife and natural habitats through community-led conservation initiatives.</li>
+            </ul>
+            <p>Through our programs, we've achieved significant impact in the Namunyak Wildlife Conservancy, an area of 850,000 acres of wilderness in the Mathews Range - a critically important watershed for Northern Kenya.</p>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div class="modal" id="about-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>About  Bright Future Foundation</h2>
+            <p> Bright Future Foundation is a non-profit organization dedicated to protecting biodiversity, supporting indigenous communities, and fighting climate change in Northern Kenya.</p>
+            <p>Founded on the principles of community-led conservation, we work in partnership with the Samburu people to preserve their cultural heritage while creating sustainable economic opportunities.</p>
+            <p>Our innovative approach combines:</p>
+            <ul>
+                <li>Community-based conservation initiatives</li>
+                <li>Nomadic education programs</li>
+                <li>Mobile healthcare services</li>
+                <li>Sustainable enterprise development</li>
+                <li>Wildlife protection and habitat restoration</li>
+            </ul>
+            <p>Through our work, we've helped establish Namunyak Wildlife Conservancy as a model for community-led conservation in Africa, protecting critical wildlife populations while improving livelihoods for local communities.</p>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal" id="contact-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Contact  Bright Future Foundation</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject">
+                        <option value="general">General Inquiry</option>
+                        <option value="donation">Donation Question</option>
+                        <option value="volunteer">Volunteer Opportunity</option>
+                        <option value="partnership">Partnership Inquiry</option>
+                        <option value="media">Media Inquiry</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group full-width">
+                    <label for="message">Message</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Donation Modal -->
+    <div class="modal" id="donate-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Make a Donation</h2>
+            <div class="donation-form">
+                <div class="donation-options">
+                    <div class="donation-type active">One time</div>
+                    <div class="donation-type">Monthly</div>
+                </div>
+                <h3>Choose an amount</h3>
+                <div class="amount-options">
+                    <div class="amount-option">$50</div>
+                    <div class="amount-option active">$100</div>
+                    <div class="amount-option">$500</div>
+                    <div class="amount-option">$1,000</div>
+                    <div class="amount-option">Other</div>
+                </div>
+                <div class="currency-select">
+                    <label for="currency">Currency</label>
+                    <select id="currency">
+                        <option>USD</option>
+                        <option>EUR</option>
+                        <option>GBP</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <h3>Payment Method</h3>
+                <div class="payment-method">
+                    <div class="payment-option active" data-method="card">
+                        <i class="far fa-credit-card"></i>
+                        <div>Credit Card</div>
+                    </div>
+                    <div class="payment-option" data-method="paypal">
+                        <i class="fab fa-paypal"></i>
+                        <div>PayPal</div>
+                    </div>
+                    <div class="payment-option" data-method="bank">
+                        <i class="fas fa-university"></i>
+                        <div>Bank Transfer</div>
+                    </div>
+                </div>
+                <div class="payment-details active" id="card-details">
+                    <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <input type="text" id="card-number" placeholder="1234 5678 9012 3456">
+                    </div>
+                    <div class="form-group">
+                        <label for="card-name">Name on Card</label>
+                        <input type="text" id="card-name" placeholder="John Doe">
+                    </div>
+                    <div class="form-group" style="display: flex; gap: 15px;">
+                        <div style="flex: 1;">
+                            <label for="expiry">Expiry Date</label>
+                            <input type="text" id="expiry" placeholder="MM/YY">
+                        </div>
+                        <div style="flex: 1;">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123">
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-details" id="paypal-details">
+                    <p>You will be redirected to PayPal to complete your donation securely.</p>
+                </div>
+                <div class="payment-details" id="bank-details">
+                    <p>Please use the following bank details for your transfer:</p>
+                    <p><strong>Bank:</strong> Kenya Commercial Bank<br>
+                    <strong>Account Name:</strong> Bright Future Foundation<br>
+                    <strong>Account Number:</strong> 1234567890<br>
+                    <strong>SWIFT Code:</strong> KCBLKENX</p>
+                    <p>Please include your name as a reference.</p>
+                </div>
+                <button class="btn btn-primary" id="process-donation">Donate Now</button>
+                <div class="success-message" id="donation-success">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Thank You for Your Donation!</h3>
+                    <p>Your contribution will help protect biodiversity and support indigenous communities in Northern Kenya.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+
+        // Donation type selection
+        const donationTypes = document.querySelectorAll('.donation-type');
+        donationTypes.forEach(type => {
+            type.addEventListener('click', function() {
+                donationTypes.forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Amount selection
+        const amountOptions = document.querySelectorAll('.amount-option');
+        amountOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                amountOptions.forEach(o => o.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Payment method selection
+        const paymentOptions = document.querySelectorAll('.payment-option');
+        const paymentDetails = document.querySelectorAll('.payment-details');
+        
+        paymentOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                paymentOptions.forEach(o => o.classList.remove('active'));
+                this.classList.add('active');
+                
+                const method = this.getAttribute('data-method');
+                paymentDetails.forEach(detail => {
+                    detail.classList.remove('active');
+                    if (detail.id === `${method}-details`) {
+                        detail.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Modal functionality
+        const modals = {
+            'foundation': document.getElementById('foundation-modal'),
+            'about': document.getElementById('about-modal'),
+            'contact': document.getElementById('contact-modal'),
+            'donate': document.getElementById('donate-modal')
+        };
+
+        const closeButtons = document.querySelectorAll('.close-modal');
+        
+        // Open modals when navigation links are clicked
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = this.getAttribute('data-target');
+                if (modals[target]) {
+                    modals[target].style.display = 'flex';
+                    document.querySelector('.nav-menu').classList.remove('active');
+                }
+            });
+        });
+
+        // Open donate modal when donate buttons are clicked
+        document.getElementById('donate-nav').addEventListener('click', function(e) {
+            e.preventDefault();
+            modals.donate.style.display = 'flex';
+            document.querySelector('.nav-menu').classList.remove('active');
+        });
+
+        document.getElementById('hero-donate').addEventListener('click', function(e) {
+            e.preventDefault();
+            modals.donate.style.display = 'flex';
+        });
+
+        document.getElementById('donate-section').addEventListener('click', function(e) {
+            e.preventDefault();
+            modals.donate.style.display = 'flex';
+        });
+
+        // Close modals when close button is clicked
+        closeButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                this.closest('.modal').style.display = 'none';
+                // Reset donation success message
+                document.getElementById('donation-success').style.display = 'none';
+            });
+        });
+
+        // Close modals when clicking outside the modal content
+        window.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal')) {
+                e.target.style.display = 'none';
+                // Reset donation success message
+                document.getElementById('donation-success').style.display = 'none';
+            }
+        });
+
+        // Process donation
+        document.getElementById('process-donation').addEventListener('click', function(e) {
+            e.preventDefault();
+            // In a real application, this would process the payment
+            // For this demo, we'll just show a success message
+            document.getElementById('donation-success').style.display = 'block';
+            
+            // Scroll to the success message
+            document.getElementById('donation-success').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Contact form submission
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+            document.getElementById('contact-modal').style.display = 'none';
+        });
+
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelector('.nav-menu').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
